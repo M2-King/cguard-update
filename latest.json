@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "url": "releases/CGuardSetup-1.7.1.exe",
-  "sha256": "7700cdac3ed5f23160487ee8ba0f255646131bb0d89700d6c31e73f11105eda1",
+  "version": "1.7.2",
+  "url": "releases/CGuardSetup-1.7.2.exe",
+  "sha256": "4bba5ae6976f9187c57c1651e1019ecee9e1f8ab70f0fe9a55e71b13a592217c",
   "size": 513536,
   "date": "2026-12-26",
-  "notes": "Stop button while deleting: what's already gone stays gone, the rest is kept. Scans again by itself right after an update, so new buttons show up at once."
+  "notes": "Fixes update checks on PCs that had C Guard 1.6.0 (old update address). Includes 1.7.1: Stop button while deleting, rescan after update."
 }
