@@ -1,8 +1,8 @@
 {
-  "version": "1.7.2",
-  "url": "releases/CGuardSetup-1.7.2.exe",
-  "sha256": "4bba5ae6976f9187c57c1651e1019ecee9e1f8ab70f0fe9a55e71b13a592217c",
-  "size": 513536,
+  "version": "1.7.3",
+  "url": "releases/CGuardSetup-1.7.3.exe",
+  "sha256": "6e666cb0d56da2751008b5fd9e35169cd73ae6234c1e9c68a5fd87abfdc35868",
+  "size": 515072,
   "date": "2026-12-26",
-  "notes": "Fixes update checks on PCs that had C Guard 1.6.0 (old update address). Includes 1.7.1: Stop button while deleting, rescan after update."
+  "notes": "Delete now waits 20 seconds in a red warning window (and a Windows notification) before anything is touched: Undo leaves everything exactly as it was. Replaces the Stop button."
 }
