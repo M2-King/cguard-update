@@ -1,9 +1,9 @@
 {
-  "version": "1.7.4",
-  "url": "releases/CGuardSetup-1.7.4.exe",
-  "sha256": "05eced2ba6980c5824b0c1fc3f6c5f7bb33980f4a96951c433070144e0a504d2",
-  "size": 531456,
-  "date": "2026-12-26",
-  "notes": "Chinese / English: follows the system language, switch in Settings or at the bottom left. Fixes buttons not changing until the page was reopened.",
-  "notes_zh": "\u4e2d\u82f1\u53cc\u8bed\uff1a\u9ed8\u8ba4\u8ddf\u968f\u7cfb\u7edf\u8bed\u8a00\uff0c\u53ef\u4ee5\u5728\u8bbe\u7f6e\u6216\u5de6\u4e0b\u89d2\u5207\u6362\u3002\u4fee\u590d\u6309\u94ae\u8981\u91cd\u5f00\u9875\u9762\u624d\u4f1a\u66f4\u65b0\u7684\u95ee\u9898\u3002"
+  "version": "1.7.5",
+  "url": "releases/CGuardSetup-1.7.5.exe",
+  "sha256": "022187636b1ea93e4b58628bf330f0ba12c8097b38adde52a7afd5ab35379a9a",
+  "size": 538624,
+  "date": "2026-12-27",
+  "notes": "Fixes from testing on real Windows: folders with links inside can be moved; delete works with very long paths, read-only and locked files (and says which file was kept and why); a move cut off by a restart is put back by itself; updates and Setup wait until a move or delete is done; moving a folder an app has open waits instead of failing.",
+  "notes_zh": "\u5728\u771f Windows \u4e0a\u6d4b\u8bd5\u540e\u4fee\u590d\uff1a\u91cc\u9762\u6709\u94fe\u63a5\u7684\u6587\u4ef6\u5939\u4e5f\u80fd\u79fb\u52a8\uff1b\u8d85\u957f\u8def\u5f84\u3001\u53ea\u8bfb\u548c\u88ab\u5360\u7528\u7684\u6587\u4ef6\u90fd\u80fd\u5220\uff08\u5220\u4e0d\u6389\u7684\u4f1a\u5199\u660e\u662f\u54ea\u4e2a\u6587\u4ef6\u3001\u4e3a\u4ec0\u4e48\uff09\uff1b\u79fb\u52a8\u88ab\u91cd\u542f\u6253\u65ad\u4f1a\u81ea\u52a8\u590d\u539f\uff1b\u66f4\u65b0\u548c\u5b89\u88c5\u7a0b\u5e8f\u4f1a\u7b49\u79fb\u52a8\u6216\u5220\u9664\u7ed3\u675f\u518d\u8fdb\u884c\uff1b\u6587\u4ef6\u5939\u88ab app \u6253\u5f00\u65f6\u79fb\u52a8\u4f1a\u7b49\u5f85\uff0c\u4e0d\u518d\u76f4\u63a5\u5931\u8d25\u3002"
 }
