@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "url": "releases/CGuardSetup-1.7.0.exe",
-  "sha256": "111128819537c04360b3743b5ca8dcf26433917c1d31f09f710e7c1ff2c2bc19",
-  "size": 512512,
+  "version": "1.7.1",
+  "url": "releases/CGuardSetup-1.7.1.exe",
+  "sha256": "7700cdac3ed5f23160487ee8ba0f255646131bb0d89700d6c31e73f11105eda1",
+  "size": 513536,
   "date": "2026-12-26",
-  "notes": "Delete for your own big files (type delete to confirm). App data: Move or Open folder. Hyper-V VMs are moved or removed by C Guard itself. Clearer 'Nothing to clean' labels. Updates itself again."
+  "notes": "Stop button while deleting: what's already gone stays gone, the rest is kept. Scans again by itself right after an update, so new buttons show up at once."
 }
