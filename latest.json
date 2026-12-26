@@ -1,8 +1,9 @@
 {
-  "version": "1.7.3",
-  "url": "releases/CGuardSetup-1.7.3.exe",
-  "sha256": "6e666cb0d56da2751008b5fd9e35169cd73ae6234c1e9c68a5fd87abfdc35868",
-  "size": 515072,
+  "version": "1.7.4",
+  "url": "releases/CGuardSetup-1.7.4.exe",
+  "sha256": "05eced2ba6980c5824b0c1fc3f6c5f7bb33980f4a96951c433070144e0a504d2",
+  "size": 531456,
   "date": "2026-12-26",
-  "notes": "Delete now waits 20 seconds in a red warning window (and a Windows notification) before anything is touched: Undo leaves everything exactly as it was. Replaces the Stop button."
+  "notes": "Chinese / English: follows the system language, switch in Settings or at the bottom left. Fixes buttons not changing until the page was reopened.",
+  "notes_zh": "\u4e2d\u82f1\u53cc\u8bed\uff1a\u9ed8\u8ba4\u8ddf\u968f\u7cfb\u7edf\u8bed\u8a00\uff0c\u53ef\u4ee5\u5728\u8bbe\u7f6e\u6216\u5de6\u4e0b\u89d2\u5207\u6362\u3002\u4fee\u590d\u6309\u94ae\u8981\u91cd\u5f00\u9875\u9762\u624d\u4f1a\u66f4\u65b0\u7684\u95ee\u9898\u3002"
 }
