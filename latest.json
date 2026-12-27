@@ -1,9 +1,9 @@
 {
-  "version": "1.7.5",
-  "url": "releases/CGuardSetup-1.7.5.exe",
-  "sha256": "022187636b1ea93e4b58628bf330f0ba12c8097b38adde52a7afd5ab35379a9a",
-  "size": 538624,
+  "version": "1.7.6",
+  "url": "releases/CGuardSetup-1.7.6.exe",
+  "sha256": "d21440dba4f21f8cc4e578f5a7c3ff7c5a965b6aec4d327345481c08966afc4b",
+  "size": 548352,
   "date": "2026-12-27",
-  "notes": "Fixes from testing on real Windows: folders with links inside can be moved; delete works with very long paths, read-only and locked files (and says which file was kept and why); a move cut off by a restart is put back by itself; updates and Setup wait until a move or delete is done; moving a folder an app has open waits instead of failing.",
-  "notes_zh": "\u5728\u771f Windows \u4e0a\u6d4b\u8bd5\u540e\u4fee\u590d\uff1a\u91cc\u9762\u6709\u94fe\u63a5\u7684\u6587\u4ef6\u5939\u4e5f\u80fd\u79fb\u52a8\uff1b\u8d85\u957f\u8def\u5f84\u3001\u53ea\u8bfb\u548c\u88ab\u5360\u7528\u7684\u6587\u4ef6\u90fd\u80fd\u5220\uff08\u5220\u4e0d\u6389\u7684\u4f1a\u5199\u660e\u662f\u54ea\u4e2a\u6587\u4ef6\u3001\u4e3a\u4ec0\u4e48\uff09\uff1b\u79fb\u52a8\u88ab\u91cd\u542f\u6253\u65ad\u4f1a\u81ea\u52a8\u590d\u539f\uff1b\u66f4\u65b0\u548c\u5b89\u88c5\u7a0b\u5e8f\u4f1a\u7b49\u79fb\u52a8\u6216\u5220\u9664\u7ed3\u675f\u518d\u8fdb\u884c\uff1b\u6587\u4ef6\u5939\u88ab app \u6253\u5f00\u65f6\u79fb\u52a8\u4f1a\u7b49\u5f85\uff0c\u4e0d\u518d\u76f4\u63a5\u5931\u8d25\u3002"
+  "notes": "Big things that were never touched can now be deleted: app and tool data (Claude, Codex, Docker, Rust, Scoop), programs, Store apps, OneDrive/iCloud, your code projects, and folders C Guard moved. C Guard first explains what it is, what you lose and whether it comes back, then you type the folder name, then the 20-second window. Windows itself and whole main folders stay protected.",
+  "notes_zh": "\u4ee5\u524d\u300c\u6c38\u8fdc\u4e0d\u78b0\u300d\u7684\u5927\u4e1c\u897f\u73b0\u5728\u53ef\u4ee5\u5220\u4e86\uff1aApp \u548c\u5de5\u5177\u6570\u636e\uff08Claude\u3001Codex\u3001Docker\u3001Rust\u3001Scoop\uff09\u3001\u7a0b\u5e8f\u3001\u5e94\u7528\u5546\u5e97\u5e94\u7528\u3001OneDrive/iCloud\u3001\u4f60\u7684\u4ee3\u7801\u9879\u76ee\uff0c\u4ee5\u53ca C Guard \u79fb\u8d70\u7684\u6587\u4ef6\u5939\u3002\u5220\u4e4b\u524d\u5148\u8bf4\u660e\u8fd9\u662f\u4ec0\u4e48\u3001\u5220\u4e86\u4f1a\u600e\u6837\u3001\u80fd\u4e0d\u80fd\u627e\u56de\uff0c\u7136\u540e\u8981\u8f93\u5165\u6587\u4ef6\u5939\u540d\uff0c\u6700\u540e\u8fd8\u6709 20 \u79d2\u53ef\u64a4\u9500\u3002Windows \u672c\u8eab\u548c\u6574\u4e2a\u4e3b\u6587\u4ef6\u5939\u4ecd\u7136\u53d7\u4fdd\u62a4\u3002"
 }
