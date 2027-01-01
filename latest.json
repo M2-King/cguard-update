@@ -1,9 +1,9 @@
 {
-  "version": "1.7.7",
-  "url": "releases/CGuardSetup-1.7.7.exe",
-  "sha256": "86520b3af4d763e71f1340e443ffe120a50d2df3940897b55940d2cac36487c5",
-  "size": 548864,
-  "date": "2026-12-27",
-  "notes": "App data (AppData folders of 2 GB or more) can now be deleted too: Move still keeps the app working; Delete explains what is lost, needs the folder name typed, then the 20-second window.",
-  "notes_zh": "App \u6570\u636e\uff08AppData \u91cc 2 GB \u4ee5\u4e0a\u7684\u6587\u4ef6\u5939\uff09\u73b0\u5728\u4e5f\u80fd\u5220\u9664\u4e86\uff1a\u79fb\u52a8\u540e app \u7167\u5e38\u80fd\u7528\uff1b\u5220\u9664\u4f1a\u5148\u8bf4\u660e\u4f1a\u4e22\u6389\u4ec0\u4e48\uff0c\u8981\u8f93\u5165\u6587\u4ef6\u5939\u540d\uff0c\u6700\u540e\u8fd8\u6709 20 \u79d2\u53ef\u64a4\u9500\u3002"
+  "version": "1.7.8",
+  "url": "releases/CGuardSetup-1.7.8.exe",
+  "sha256": "51a26854769261961b4be5368d0de96ff18ede99fb93c88bd023935158627b78",
+  "size": 553984,
+  "date": "2027-01-01",
+  "notes": "Finds new big things: scans again by itself when drive C loses 5 GB (and every 6 hours). Big or fast-growing folders of no known kind are listed (Move, Delete with the name typed, Open folder); a big Temp folder gets Clean now. Edge/WebView2 and Package Cache can no longer be deleted. Phones can pair with a 6-character code at timking.org/pair.",
+  "notes_zh": "\u80fd\u53d1\u73b0\u65b0\u5192\u51fa\u6765\u7684\u5927\u4e1c\u897f\u4e86\uff1aC \u76d8\u5c11\u4e86 5 GB \u4f1a\u81ea\u52a8\u91cd\u65b0\u626b\u63cf\uff08\u5e73\u65f6\u6bcf 6 \u5c0f\u65f6\u4e00\u6b21\uff09\u3002\u4e0d\u5c5e\u4e8e\u5df2\u77e5\u7c7b\u578b\u3001\u4f46\u5f88\u5927\u6216\u6da8\u5f97\u5f88\u5feb\u7684\u6587\u4ef6\u5939\u4e5f\u4f1a\u5217\u51fa\u6765\uff08\u53ef\u4ee5\u79fb\u52a8\u3001\u8f93\u5165\u540d\u5b57\u540e\u5220\u9664\u3001\u6253\u5f00\u6587\u4ef6\u5939\uff09\uff1b\u4e34\u65f6\u6587\u4ef6\u5939\u592a\u5927\u53ef\u4ee5\u4e00\u952e\u6e05\u7406\u3002Edge / WebView2 \u548c Package Cache \u4e0d\u518d\u80fd\u5220\u9664\u3002\u624b\u673a\u53ef\u4ee5\u5728 timking.org/pair \u8f93\u5165 6 \u4f4d\u914d\u5bf9\u7801\u8fde\u63a5\u3002"
 }
